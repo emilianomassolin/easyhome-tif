@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "https://value-pierre-indexes-extra.trycloudflare.com/$1" }
+    { "source": "/(.*)", "destination": "https://cho-ciao-wellington-tiger.trycloudflare.com/$1" }
   ]
 }

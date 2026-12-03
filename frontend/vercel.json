@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "https://cho-ciao-wellington-tiger.trycloudflare.com/$1" }
+    { "source": "/(.*)", "destination": "https://glucose-tribe-interview-reproduce.trycloudflare.com/$1" }
   ]
 }

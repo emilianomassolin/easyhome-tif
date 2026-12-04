@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "https://glucose-tribe-interview-reproduce.trycloudflare.com/$1" }
+    { "source": "/(.*)", "destination": "https://markets-texts-legacy-ala.trycloudflare.com/$1" }
   ]
 }

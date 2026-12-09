@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "https://markets-texts-legacy-ala.trycloudflare.com/$1" }
+    { "source": "/(.*)", "destination": "https://stopped-displaying-quebec-mind.trycloudflare.com/$1" }
   ]
 }

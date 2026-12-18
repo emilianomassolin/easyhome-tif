@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "https://wolf-necessary-foto-sale.trycloudflare.com/$1" }
+    { "source": "/(.*)", "destination": "https://dodge-basics-communication-ecological.trycloudflare.com/$1" }
   ]
 }

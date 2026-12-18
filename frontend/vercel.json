@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "https://shadows-donated-substantial-ronald.trycloudflare.com/$1" }
+    { "source": "/(.*)", "destination": "https://advisory-store-discussion-sofa.trycloudflare.com/$1" }
   ]
 }

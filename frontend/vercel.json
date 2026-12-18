@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "https://disabled-checkout-accessible-premier.trycloudflare.com/$1" }
+    { "source": "/(.*)", "destination": "https://coming-born-hawaii-exchanges.trycloudflare.com/$1" }
   ]
 }

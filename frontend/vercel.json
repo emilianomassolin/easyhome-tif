@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "https://sells-broker-seen-groundwater.trycloudflare.com/$1" }
+    { "source": "/(.*)", "destination": "https://plaintiff-managers-consortium-nelson.trycloudflare.com/$1" }
   ]
 }
